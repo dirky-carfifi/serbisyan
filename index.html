@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Babala at Paalala - Barangay Community Portal</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        background: #f5f9f5;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      .tips-container {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%232e7d32" opacity="0.1" width="100" height="100"/><path fill="%232e7d32" opacity="0.2" d="M30,30L70,30L70,70L30,70Z"/></svg>');
+        padding: 20px;
+      }
+
+      .tips-card {
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 2.5rem 2rem;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(46, 125, 50, 0.3);
+        width: 100%;
+        max-width: 800px;
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        border: 2px solid #2e7d32;
+      }
+
+      .tips-card h2 {
+        text-align: center;
+        color: #2e7d32;
+        margin-bottom: 1rem;
+        font-size: 2.2rem;
+        font-weight: 700;
+        border-bottom: 2px solid rgba(46, 125, 50, 0.3);
+        padding-bottom: 15px;
+      }
+
+      .tips-card p {
+        font-size: 1.1rem;
+        color: #333;
+        margin-bottom: 1rem;
+      }
+
+      .warnings-container {
+        margin: 20px 0;
+      }
+
+      .warning-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 20px;
+        background: rgba(46, 125, 50, 0.1);
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        border-left: 4px solid #2e7d32;
+      }
+
+      .warning-icon {
+        background: #2e7d32;
+        color: white;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+        flex-shrink: 0;
+      }
+
+      .warning-content h3 {
+        color: #2e7d32;
+        margin-bottom: 8px;
+        font-size: 1.2rem;
+      }
+
+      .btn-primary {
+        display: inline-block;
+        background: #2e7d32;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 5px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 1rem;
+        transition: all 0.3s;
+        text-align: center;
+        text-decoration: none;
+        box-shadow: 0 3px 10px rgba(46, 125, 50, 0.3);
+      }
+
+      .btn-primary:hover {
+        background: #1b5e20;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(46, 125, 50, 0.4);
+      }
+
+      .btn-primary i {
+        margin-left: 8px;
+      }
+
+      .logo {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .logo h1 {
+        color: #2e7d32;
+        font-size: 2.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      .logo i {
+        font-size: 2.8rem;
+      }
+
+      @media (max-width: 768px) {
+        .tips-card {
+          padding: 1.5rem 1.2rem;
+        }
+
+        .tips-card h2 {
+          font-size: 1.8rem;
+        }
+
+        .tips-card p {
+          font-size: 1rem;
+        }
+
+        .warning-item {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .warning-icon {
+          margin-right: 0;
+          margin-bottom: 10px;
+          align-self: center;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .tips-card {
+          padding: 1.2rem 1rem;
+          max-width: 95vw;
+        }
+
+        .logo h1 {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tips-container">
+      <div class="tips-card">
+        <div class="logo">
+          <h1>
+            <i class="fas fa-people-carry"></i> Serbisyan Community Portal
+          </h1>
+        </div>
+
+        <h2>Babala at Paalala</h2>
+
+        <p>
+          Maligayang pagdating sa Barangay Community Portal. Narito ang ilang
+          mahahalagang paalala at babala para sa ligtas at maayos na paggamit ng
+          aming serbisyo:
+        </p>
+
+        <div class="warnings-container">
+          <div class="warning-item">
+            <div class="warning-icon">
+              <i class="fas fa-user-shield"></i>
+            </div>
+            <div class="warning-content">
+              <h3>Privacy at Seguridad</h3>
+              <p>
+                Huwag ibahagi ang iyong personal na impormasyon sa iba. Ang
+                lahat ng dokumentong hihilingin ay para lamang sa opisyal na
+                transaksyon ng barangay.
+              </p>
+            </div>
+          </div>
+
+          <div class="warning-item">
+            <div class="warning-icon">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="warning-content">
+              <h3>Tamang Impormasyon</h3>
+              <p>
+                Siguraduhin na tama at kumpleto ang mga impormasyong ilalagay sa
+                mga form. Ang maling impormasyon ay maaaring magresulta sa
+                pagkaantala o pagtanggi ng iyong request.
+              </p>
+            </div>
+          </div>
+
+          <div class="warning-item">
+            <div class="warning-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="warning-content">
+              <h3>Processing Time</h3>
+              <p>
+                Ang mga dokumentong hiniling online ay maaaring tumagal ng 2-3
+                araw bago makuha. Mangyaring maghintay ng text o tawag mula sa
+                barangay para sa update.
+              </p>
+            </div>
+          </div>
+
+          <div class="warning-item">
+            <div class="warning-icon">
+              <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <div class="warning-content">
+              <h3>Mga Requirements</h3>
+              <p>
+                Maghanda ng mga orihinal na dokumento para sa verification
+                pagdating sa barangay upang kunin ang iyong dokumento.
+              </p>
+            </div>
+          </div>
+
+          <div class="warning-item">
+            <div class="warning-icon">
+              <i class="fas fa-money-bill-wave"></i>
+            </div>
+            <div class="warning-content">
+              <h3>Bayarin at Fees</h3>
+              <p>
+                Ang ilang serbisyo ay maaaring may kaakibat na bayarin. Ang mga
+                opisyal na bayarin ay sisingilin lamang sa barangay hall at
+                hindi sa pamamagitan ng online na paraan.
+              </p>
+            </div>
+          </div>
+
+          <div class="warning-item">
+            <div class="warning-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <div class="warning-content">
+              <h3>Customer Support</h3>
+              <p>
+                Para sa mga katanungan o problema sa paggamit ng portal,
+                mangyaring makipag-ugnayan sa aming support team sa (02)
+                1234-5678 o mag-email sa dirkyc@gmail.com.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <p style="text-align: center; font-weight: 600; color: #2e7d32">
+          Salamat sa paggamit ng aming Barangay Community Portal. Nandito kami
+          para magserbisyo!
+        </p>
+
+        <div style="text-align: center">
+          <a href="home.html" class="btn-primary">
+            Pumunta sa Portal <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
